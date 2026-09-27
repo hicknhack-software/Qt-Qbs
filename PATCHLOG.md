@@ -3,3 +3,4 @@
 - Keep Qbs compatible with older MSVC runtimes by disabling the constexpr mutex constructor.
 - Allow CMake packages to configure a separate Qt library directory for runtime lookup.
 - Use an existing Qbs plugin directory directly during plugin lookup.
+- Link exported object files into dependent products and select modern C++ modes with MSVC.
