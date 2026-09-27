@@ -1,0 +1,3 @@
+# Qbs Patch Log
+
+- Keep Qbs compatible with older MSVC runtimes by disabling the constexpr mutex constructor.

@@ -6,6 +6,8 @@ software project, regardless of programming language, toolkit, or libraries used
 
 ## Documentation
 
+See the [patch log](PATCHLOG.md) for changes in this build.
+
 Qbs product documentation is available at [doc.qt.io/qbs](http://doc.qt.io/qbs/index.html)
 
 The project's homepage is [wiki.qt.io/qbs](http://wiki.qt.io/qbs)
