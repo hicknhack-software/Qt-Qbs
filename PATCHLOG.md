@@ -6,3 +6,4 @@
 - Link exported object files into dependent products and select modern C++ modes with MSVC.
 - Set C++ standard flags in generated Visual Studio projects and omit filter files and solution dependency entries.
 - Include generated Qt meta-object sources when building Qbs.
+- Skip CppLibrary groups that have no files.
