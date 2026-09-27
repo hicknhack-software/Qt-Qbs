@@ -10,3 +10,4 @@
 - Build and package Qbs for multiple Qt versions with a GitHub Actions workflow.
 - Remove unused state from the Qbs process wrapper.
 - Allow generated Qt meta-object includes in clang-tidy's include checks.
+- Test that consumers link object files from exported object products.
