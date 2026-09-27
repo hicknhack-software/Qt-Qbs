@@ -11,3 +11,4 @@
 - Remove unused state from the Qbs process wrapper.
 - Allow generated Qt meta-object includes in clang-tidy's include checks.
 - Test that consumers link object files from exported object products.
+- Download Qt Creator from the Qt release archive for CI builds.
