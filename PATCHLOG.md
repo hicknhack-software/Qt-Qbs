@@ -7,3 +7,4 @@
 - Set C++ standard flags in generated Visual Studio projects and omit filter files and solution dependency entries.
 - Include generated Qt meta-object sources when building Qbs.
 - Skip CppLibrary groups that have no files.
+- Build and package Qbs for multiple Qt versions with a GitHub Actions workflow.
