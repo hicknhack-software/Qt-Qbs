@@ -8,3 +8,4 @@
 - Include generated Qt meta-object sources when building Qbs.
 - Skip CppLibrary groups that have no files.
 - Build and package Qbs for multiple Qt versions with a GitHub Actions workflow.
+- Remove unused state from the Qbs process wrapper.
