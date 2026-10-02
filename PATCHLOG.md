@@ -12,3 +12,4 @@
 - Allow generated Qt meta-object includes in clang-tidy's include checks.
 - Test that consumers link object files from exported object products.
 - Download Qt Creator from the Qt release archive for CI builds.
+- Use the selected build configuration's Qbs executable and build-tree modules to generate QML type descriptions.
