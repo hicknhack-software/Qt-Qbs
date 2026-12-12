@@ -13,3 +13,4 @@
 - Test that consumers link object files from exported object products.
 - Download Qt Creator from the Qt release archive for CI builds.
 - Use the selected build configuration's Qbs executable and build-tree modules to generate QML type descriptions.
+- Install the official universal ccache binary for macOS CI builds so Intel runners can skip building ccache and its dependencies from source. The macOS test jobs skip the unused ccache dependency.
